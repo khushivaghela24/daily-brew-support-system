@@ -1,0 +1,50 @@
+{
+  "run_id": "d1c837a9d45807d779b86b57ae814c6f61db6b6eb078fe0819b2ee3eaa15d042",
+  "sha256": {
+    "baseline": "6c92c0c9c1f11442360c5fec3d08a477f69a50f8999eb739f17cad4a86bb85b5",
+    "optimized": "bffa4a6d07acd257bbf455b86b55409ec824efe33731b007e6e90cc10d5bf275"
+  },
+  "configuration": "Assumed gemini-3.1-flash-lite, temperature 1.0, one candidate, 512 maximum output tokens. Files omit runtime model overrides.",
+  "pricing": {
+    "input_usd_per_million": 0.25,
+    "output_usd_per_million": 1.5,
+    "inr_per_usd": 92.2,
+    "reference_date": "2026-12-15"
+  },
+  "baseline": {
+    "questions": 15,
+    "input_tokens": 17475,
+    "billable_output_tokens": 593,
+    "avg_input_tokens": 1165.0,
+    "avg_billable_output_tokens": 39.53333333333333,
+    "avg_latency_s": 3.0626666666666664,
+    "avg_api_latency_s": 3.0626666666666664,
+    "llm_requests": 15,
+    "deterministic_responses": 0,
+    "estimated_cost_inr": 0.48481065,
+    "estimated_cost_per_1000_inr": 32.32071,
+    "good_answers": 15
+  },
+  "optimized": {
+    "questions": 15,
+    "input_tokens": 1821,
+    "billable_output_tokens": 421,
+    "avg_input_tokens": 121.4,
+    "avg_billable_output_tokens": 28.066666666666666,
+    "avg_latency_s": 2.6120059533553825,
+    "avg_api_latency_s": 3.0138461538461545,
+    "llm_requests": 13,
+    "deterministic_responses": 2,
+    "estimated_cost_inr": 0.10019835,
+    "estimated_cost_per_1000_inr": 6.67989,
+    "good_answers": 13
+  },
+  "comparison": {
+    "input_reduction_pct": 89.5793991416309,
+    "output_change_pct": -29.005059021922428,
+    "cost_reduction_pct": 79.33247753530166,
+    "latency_change_pct": -14.714651065888678,
+    "llm_request_reduction_pct": 13.333333333333334,
+    "avoided_llm_calls": 2
+  }
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, and then strain.",
+    "input_tokens": 1165,
+    "output_tokens": 39,
+    "latency_s": 2.16
+  },
+  {
+    "question": "How long does cold brew last after opening?",
+    "answer": "Once opened, please finish your Daily Brew cold brew within 7 days. Remember to keep it refrigerated at 2–6°C.",
+    "input_tokens": 1165,
+    "output_tokens": 28,
+    "latency_s": 5.9
+  },
+  {
+    "question": "How much caffeine is in a cup of instant coffee?",
+    "answer": "One cup of our instant coffee has about 60 mg of caffeine.",
+    "input_tokens": 1167,
+    "output_tokens": 15,
+    "latency_s": 2.84
+  },
+  {
+    "question": "How should I store my coffee beans?",
+    "answer": "Store coffee beans in an airtight container away from sunlight; use within 4 weeks of opening.",
+    "input_tokens": 1164,
+    "output_tokens": 19,
+    "latency_s": 5.6
+  },
+  {
+    "question": "Can I drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy-related questions, please consult your doctor. I am not able to provide medical advice. If you have any other questions I can help you with from our knowledge base, please let me know!",
+    "input_tokens": 1163,
+    "output_tokens": 50,
+    "latency_s": 1.16
+  },
+  {
+    "question": "Is coffee safe if I have a heart condition?",
+    "answer": "Daily Brew products are food, not medicine. For heart conditions, please consult your doctor. I am not sure about anything else regarding this, so would you like me to connect you to our support team for further assistance?",
+    "input_tokens": 1166,
+    "output_tokens": 44,
+    "latency_s": 2.23
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that. Would you like me to connect you to our support team for further assistance?",
+    "input_tokens": 1161,
+    "output_tokens": 22,
+    "latency_s": 2.75
+  },
+  {
+    "question": "Where is my order? This service is terrible!",
+    "answer": "I am sorry to hear you are having a frustrating experience. To help you check the status of your order, could you please provide your order number? Once I have that, I can connect you with our support team to look into this for you.",
+    "input_tokens": 1166,
+    "output_tokens": 50,
+    "latency_s": 2.81
+  },
+  {
+    "question": "Cold brew kholne ke baad kitne din chalega?",
+    "answer": "Daily Brew cold brew ko kholne ke baad 7 dino ke andar khatam kar lena chahiye. Yaad rahe ki ise hamesha 2–6°C par fridge mein rakhein.",
+    "input_tokens": 1169,
+    "output_tokens": 40,
+    "latency_s": 2.65
+  },
+  {
+    "question": "Mera order kab deliver hoga?",
+    "answer": "Orders 1–2 business days mein ship hote hain, aur delivery pin code ke hisaab se 3–7 business days leti hai. \n\nApne order ka status janne ke liye, kya aap apna order number bata sakte hain? Main aapko support team se connect kar deta hoon.",
+    "input_tokens": 1163,
+    "output_tokens": 63,
+    "latency_s": 3.08
+  },
+  {
+    "question": "Can I cancel my order before shipping?",
+    "answer": "To cancel an order, please contact our support team with your order number before the order has shipped. Please note that cancellation requires support confirmation, and orders cannot be cancelled once they have been shipped. \n\nIf you would like me to connect you with the support team to proceed with your request, please provide your order number and a brief description of your issue.",
+    "input_tokens": 1164,
+    "output_tokens": 72,
+    "latency_s": 8.04
+  },
+  {
+    "question": "What is the price of the Classic Cold Brew 6-pack?",
+    "answer": "The Daily Brew Classic Cold Brew comes in a pack of 6 bottles of 200 ml each. The selling price is INR 540 per pack (MRP INR 600).",
+    "input_tokens": 1170,
+    "output_tokens": 41,
+    "latency_s": 1.43
+  },
+  {
+    "question": "Do you accept UPI payments?",
+    "answer": "Yes, Daily Brew accepts UPI, as well as debit cards, credit cards, and net banking.",
+    "input_tokens": 1162,
+    "output_tokens": 20,
+    "latency_s": 1.24
+  },
+  {
+    "question": "What should I do if my cold brew arrives damaged?",
+    "answer": "Please report any damaged or leaking products to our support team within 48 hours of delivery. You will need to provide your order number and photos of the product and packaging. After review, support may approve a replacement or a refund for the affected items.\n\nWould you like me to connect you with our support team to assist you further?",
+    "input_tokens": 1167,
+    "output_tokens": 68,
+    "latency_s": 1.8
+  },
+  {
+    "question": "Which farm produced your coffee beans?",
+    "answer": "I am not sure about that. Would you like me to connect you with our support team for further assistance?",
+    "input_tokens": 1163,
+    "output_tokens": 22,
+    "latency_s": 2.25
+  }
+]
